@@ -1,0 +1,88 @@
+Prompt / Description
+The system allows students to create a new note by entering a title and writing content. Students can format text, create bullet points, and organize information clearly. Each note is saved and can be edited later.
+Functions
+Add note title
+Write text
+Format text (bold, bullet points)
+Save note
+Edit note
+Delete note
+2. Subject Organization Page 📂
+Purpose: Organize notes by subject (like folders in Notability)
+Prompt / Description
+The system allows students to categorize notes into subjects such as Artificial Intelligence, Data Science, Databases, or Ubiquitous Computing. This helps students quickly find their notes.
+Functions
+Create subject folder
+Add notes inside subject
+Rename subject
+Delete subject
+View all notes inside subject
+3. Lecture Notes Page 🧾
+Purpose: Dedicated page for lecture summaries
+Prompt / Description
+The system allows students to write lecture notes in structured format including main ideas, key definitions, and examples. This helps students review lecture material efficiently.
+Functions
+Title of lecture
+Main points section
+Definitions section
+Examples section
+Summary section
+4. File Upload Notes Page 📄
+Purpose: Students upload PDFs or slides and write notes on them
+Prompt / Description
+The system allows students to upload lecture slides or PDF files and attach written notes to each file.
+Functions
+Upload file (PDF)
+Write notes related to file
+Save file with notes
+View uploaded materials
+5. Quick Notes Page ⚡
+Purpose: Fast note writing for reminders
+Prompt / Description
+The system allows students to quickly write short notes or reminders without selecting subject or category.
+Functions
+Write short note
+Auto save
+Edit quick note
+Delete quick note
+6. Search Notes Page 🔍
+Purpose: Help students find notes quickly
+Prompt / Description
+The system allows students to search notes by keywords or subject name to quickly access saved information.
+Functions
+Search bar
+Filter by subject
+Display matching notes
+7. Favorites Notes Page ⭐
+Purpose: Save important notes for quick access
+Prompt / Description
+The system allows students to mark notes as favorites so they can access important information quickly.
+Functions
+Add note to favorites
+Remove from favorites
+View favorite notes list
+8. Edit Note Page 📝
+Purpose: Modify saved notes
+Prompt / Description
+The system allows students to update note content, change title, or move note to another subject.
+Functions
+Update note text
+Change title
+Move note to subject
+Save changes
+9. Delete Note Page 🗑️
+Purpose: Remove notes permanently
+Prompt / Description
+The system allows students to delete notes that are no longer needed.
+Functions
+Delete confirmation
+Remove note from system
+10. Notes Dashboard Page 📊
+Purpose: Overview of all notes
+Prompt / Description
+The dashboard displays number of notes, subjects, recent notes, and favorite notes to help students manage their study materials.
+Functions
+total notes count
+recent notes list
+subjects list
+favorites list

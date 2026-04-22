@@ -1,0 +1,67 @@
+es — if the doctor wants 10 worked interaction pages with the student, that usually means 10 pages/screens where the student interacts with the system, not just 10 hidden functions.
+For your Smart University Campus Assistant, here is a strong set of 10 student interaction pages you can use:
+10 student interaction pages
+1. Login Page
+This page allows the student to enter their university ID and password to access the system securely. It is the entry point of the assistant and ensures that only authorized users can use personalized campus services.
+Student interaction:
+Enter student ID
+Enter password
+Click login
+2. Home Page
+This is the main page of the system. It introduces the Smart University Campus Assistant and gives the student quick access to all campus services through navigation buttons or menus.
+Student interaction:
+View welcome message
+Choose a service
+Navigate to chatbot, courses, events, or contacts
+3. Chatbot Page
+This is the core interaction page where the student communicates directly with the assistant using text. The student types a question, and the chatbot provides an immediate response.
+Student interaction:
+Type a question
+Send message
+Receive chatbot reply
+Example questions:
+Where is the library?
+When does registration start?
+How can I contact the CS department?
+4. FAQ Page
+This page displays common questions and answers related to university services. It helps students quickly find answers without typing full questions into the chatbot.
+Student interaction:
+Browse FAQs
+Search a question
+Read the answer
+5. Courses Information Page
+This page provides students with course-related information such as course names, instructors, schedules, and course descriptions.
+Student interaction:
+View list of courses
+Search for a course
+Open course details
+6. Academic Calendar Page
+This page shows important academic dates such as semester start, registration deadlines, exam periods, and holidays.
+Student interaction:
+View academic dates
+Check semester timeline
+Search for a specific date or event
+7. Campus Locations Page
+This page helps students find university facilities such as the library, labs, departments, and administration buildings.
+Student interaction:
+Search for a location
+View building name
+Read location details
+8. Events and Announcements Page
+This page displays upcoming university events, workshops, seminars, and important announcements for students.
+Student interaction:
+View current events
+Check announcement details
+Read event date and location
+9. Contact and Office Hours Page
+This page provides contact information for departments, instructors, and administrative offices, along with office hours when available.
+Student interaction:
+Search department or staff name
+View email and phone number
+Check office hours
+10. Feedback Page
+This page allows the student to evaluate the system and submit comments about the chatbot service. It is useful for improving the assistant in future versions.
+Student interaction:
+Rate the chatbot service
+Write feedback
+Submit response

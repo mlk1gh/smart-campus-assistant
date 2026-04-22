@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/instructor-panel/"
+title = "KFU Instructor Panel"
+version = "1.0.0"
+id = "artifacts/instructor-panel"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/instructor-panel/" ]
+localPort = 21919
+
+[services.development]
+run = "pnpm --filter @workspace/instructor-panel run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/instructor-panel", "run", "build" ]
+publicDir = "artifacts/instructor-panel/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21919"
+BASE_PATH = "/instructor-panel/"
